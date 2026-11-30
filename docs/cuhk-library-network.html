@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CUHK Library Topological Network</title>
+<link rel="icon" href="data:,">
 <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
 <style>
   html,body{height:100%;margin:0;font-family:"Segoe UI",Arial,"PingFang SC","Microsoft JhengHei",sans-serif;background:#0f1420;color:#e8ecf5}
@@ -69,8 +70,10 @@ sel.addEventListener("change", () => {
         show.add("campus:university_station");
     });
   }
-  nodes.forEach(n => nodes.update({ id: n.id, hidden: !show.has(n.id) }));
-  edges.forEach(e => edges.update({ id: e.id, hidden: !(show.has(e.from) && show.has(e.to)) }));
+  g.setData({
+    nodes: nodes.get({ filter: n => show.has(n.id) }),
+    edges: edges.get({ filter: e => show.has(e.from) && show.has(e.to) })
+  });
 });
 </script>
 </body>

@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CUHK Library Map</title>
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
   :root {
@@ -222,6 +223,15 @@ function wgs2gcj(lat, lng) {
   dLng = (dLng * 180) / (a / sqrtMagic * Math.cos(radLat) * Math.PI);
   return [lat + dLat, lng + dLng];
 }
+function gcj2wgs(lat, lng) {
+  let wgsLat = lat, wgsLng = lng;
+  for (let i = 0; i < 3; i++) {
+    const [gcjLat, gcjLng] = wgs2gcj(wgsLat, wgsLng);
+    wgsLat += lat - gcjLat;
+    wgsLng += lng - gcjLng;
+  }
+  return [wgsLat, wgsLng];
+}
 function transformLat(x, y) {
   let ret = -100 + 2*x + 3*y + 0.2*y*y + 0.1*x*y + 0.2*Math.sqrt(Math.abs(x));
   ret += (20*Math.sin(6*x*Math.PI) + 20*Math.sin(2*x*Math.PI)) * 2/3;
@@ -237,14 +247,24 @@ function transformLng(x, y) {
   return ret;
 }
 let gcjMode = false;
+function markerPosition(lib) {
+  return gcjMode ? wgs2gcj(lib.lat, lib.lng) : [lib.lat, lib.lng];
+}
+
 esri.addTo(map);
 map.on("baselayerchange", e => {
-  gcjMode = (e.layer === gaode);
+  const nextGcjMode = e.layer === gaode;
+  if (nextGcjMode === gcjMode) return;
+  const { lat, lng } = map.getCenter();
+  const center = nextGcjMode ? wgs2gcj(lat, lng) : gcj2wgs(lat, lng);
+  const openMarker = Object.values(markers).find(marker => marker.isPopupOpen());
+  openMarker?.closePopup();
+  gcjMode = nextGcjMode;
   LIBS.forEach(lib => {
-    const pos = gcjMode ? wgs2gcj(lib.lat, lib.lng) : [lib.lat, lib.lng];
-    markers[lib.code].setLatLng(pos);
+    markers[lib.code].setLatLng(markerPosition(lib));
   });
-  map.setView(gcjMode ? wgs2gcj(map.getCenter().lat, map.getCenter().lng) : map.getCenter(), map.getZoom(), { animate: false });
+  map.setView(center, map.getZoom(), { reset: true });
+  openMarker?.openPopup();
 });
 
 L.control.layers({
@@ -278,7 +298,7 @@ function popupHtml(lib) {
 }
 
 LIBS.forEach(lib => {
-  const m = L.marker([lib.lat, lib.lng], { icon: pinIcon(lib), title: lib.name }).addTo(map);
+  const m = L.marker(markerPosition(lib), { icon: pinIcon(lib), title: lib.name }).addTo(map);
   m.bindPopup(popupHtml(lib), { maxWidth: 280 });
   markers[lib.code] = m;
 });
@@ -310,8 +330,8 @@ ZONES.forEach(z => {
 function select(code) {
   const lib = LIBS.find(l => l.code === code);
   document.querySelectorAll(".lib-card").forEach(c => c.classList.toggle("active", c.dataset.code === code));
-  map.flyTo([lib.lat, lib.lng], lib.off ? 16 : 18, { duration: 0.8 });
   markers[code].openPopup();
+  map.flyTo(markers[code].getLatLng(), lib.off ? 16 : 18, { duration: 0.8 });
 }
 
 document.getElementById("search").addEventListener("input", e => {
