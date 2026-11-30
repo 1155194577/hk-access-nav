@@ -1,0 +1,392 @@
+{
+ "source": "https://www.lib.cuhk.edu.hk/en/collections/location/ + floorplan pages",
+ "generated": "2026-11-29",
+ "note": "PDFs are raster art; zones/facilities reconstructed from official collection-location tables and library pages. PDF page links kept per floor.",
+ "subjects": {
+  "A General": "UL CCL NAL UCL",
+  "B-BD Philosophy": "UCL",
+  "BF Psychology": "UL",
+  "BH,BJ Aesthetics/Ethics": "UCL",
+  "BL-BX Religion": "CCL",
+  "C-F History": "UL",
+  "G-GF,GN-GT Geography/Anthropology": "UL",
+  "GV Recreation/Sports": "CCL",
+  "H Social Sciences": "UL",
+  "J Political Science": "UL",
+  "K Law": "LAW",
+  "L Education": "CCL",
+  "M Music": "CCL",
+  "N(except NA) Fine Arts": "NAL",
+  "NA Architecture": "ARL",
+  "P Philology/Linguistics": "UL",
+  "PE,PR,PS English/American Lit": "UL",
+  "PL Chinese/East Asian Languages": "NAL",
+  "PN1560-1599,2000-3310 Performing Arts/Theatre": "CCL",
+  "Other P Languages/Lit": "UL",
+  "Q Science/Pre-clinical": "UL MEL",
+  "S Agriculture": "UL",
+  "T(except TH) Technology": "UL",
+  "TH Building Construction": "ARL",
+  "U,V Military Science": "UL",
+  "W(NLM) Medicine": "UL MEL",
+  "Z Bibliography/Library Science": "UL CCL NAL UCL"
+ },
+ "libraries": [
+  {
+   "code": "UL",
+   "name": "University Library",
+   "building": "University Library (H3), Central Campus",
+   "lat": 22.419498675716074,
+   "lng": 114.20491129159927,
+   "approx": false,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2025/05/ul-20250527.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/ul/",
+   "vr_tour": "https://storage.net-fs.com/hosting/7884839/10/",
+   "floors": [
+    {
+     "floor": "LG",
+     "zones": [
+      "Learning Garden",
+      "Multimedia / AV",
+      "DVD / VCD / Video",
+      "Theses",
+      "Indexes & Abstracts",
+      "Reference Stack",
+      "Ref Oversize",
+      "Gov Doc Oversize",
+      "Bound Newspapers"
+     ]
+    },
+    {
+     "floor": "G",
+     "zones": [
+      "Service Counter",
+      "Reserve",
+      "Good Reads",
+      "Microform",
+      "Thesis Microform",
+      "University General Education"
+     ]
+    },
+    {
+     "floor": "1F",
+     "zones": [
+      "Reference Reading Room",
+      "Atlas Stands",
+      "Map Cabinet",
+      "Government Documents",
+      "CUHK Repository",
+      "HK Literature"
+     ]
+    },
+    {
+     "floor": "2F",
+     "zones": [
+      "Books A-HE",
+      "Current Periodicals",
+      "Current Newspapers"
+     ]
+    },
+    {
+     "floor": "3F",
+     "zones": [
+      "Books HF-J, P",
+      "Chinese Overseas Collection",
+      "Special Collections Reading Room"
+     ]
+    },
+    {
+     "floor": "4F",
+     "zones": [
+      "Books Q-Z",
+      "HK Studies",
+      "Oversize"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LAW",
+   "name": "Lee Quo Wei Law Library",
+   "building": "3/F-4/F, Tin Ka Ping Building",
+   "lat": 22.419483798848937,
+   "lng": 114.2045545578003,
+   "approx": false,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2026/01/law-20251231-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/law/",
+   "vr_tour": "https://storage.net-fs.com/hosting/7884839/13/",
+   "floors": [
+    {
+     "floor": "3F",
+     "zones": [
+      "Books KNP-KNQ, KNS-KZ, Non-K",
+      "Law Periodicals",
+      "Primary Sources"
+     ]
+    },
+    {
+     "floor": "4F",
+     "zones": [
+      "Books K-KNN, KNR",
+      "Help Desk",
+      "AV / CDROM / DVD / VCD",
+      "Mediation Institute Collection",
+      "New Additions",
+      "Oversize"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CCL",
+   "name": "Chung Chi College Elisabeth Luce Moore Library",
+   "building": "Chung Chi College",
+   "lat": 22.41653566823139,
+   "lng": 114.20866370201111,
+   "approx": false,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2025/05/ccl-20250508-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/ccl/",
+   "floors": [
+    {
+     "floor": "LG",
+     "zones": [
+      "Periodicals BL-LT",
+      "Primary / Secondary Textbooks",
+      "Early Childhood Materials"
+     ]
+    },
+    {
+     "floor": "G",
+     "zones": [
+      "Help Desk",
+      "Reserve",
+      "Reference",
+      "Current Newspapers",
+      "General Education",
+      "Gov Documents",
+      "Atlas / Maps",
+      "New Additions"
+     ]
+    },
+    {
+     "floor": "1F",
+     "zones": [
+      "Books A-L"
+     ]
+    },
+    {
+     "floor": "2F",
+     "zones": [
+      "Books M-Z",
+      "AV / DVD / VCD / Multimedia",
+      "Theatre Archive",
+      "Bound Newspapers",
+      "Oversize"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ARL",
+   "name": "Architecture Library",
+   "building": "3/F-4/F, Lee Shau Kee Architecture Building",
+   "lat": 22.41624,
+   "lng": 114.2118,
+   "approx": false,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2026/09/ARL-20260922-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/arl/",
+   "floors": [
+    {
+     "floor": "3F",
+     "zones": [
+      "Books A-N",
+      "Help Desk",
+      "Reserve",
+      "Current Periodicals",
+      "Theses",
+      "Maps",
+      "Current Newspapers",
+      "Oversize",
+      "AV (ask desk)"
+     ]
+    },
+    {
+     "floor": "4F",
+     "zones": [
+      "Books N-Z",
+      "Reference",
+      "Gov Documents",
+      "Bound Periodicals"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "WMYLC",
+   "name": "Learning Commons (WMY)",
+   "building": "Wu Ho Man Yuen Building",
+   "lat": 22.4174,
+   "lng": 114.2102,
+   "approx": true,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2025/05/wmylc-20250508-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/wmylc/",
+   "vr_tour": "https://storage.net-fs.com/hosting/7884839/5/",
+   "floors": [
+    {
+     "floor": "G",
+     "zones": [
+      "Collaborative Learning Commons",
+      "IT-rich study space"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "NAL",
+   "name": "New Asia College Ch'ien Mu Library",
+   "building": "New Asia College",
+   "lat": 22.4215167,
+   "lng": 114.2085333,
+   "approx": false,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2025/05/nal-20250530-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/nal/",
+   "floor_pages": {
+    "LG": "https://www.lib.cuhk.edu.hk/en/floorplan/nal/lgf/",
+    "G": "https://www.lib.cuhk.edu.hk/en/floorplan/nal/gf/",
+    "1F": "https://www.lib.cuhk.edu.hk/en/floorplan/nal/1f/",
+    "2F": "https://www.lib.cuhk.edu.hk/en/floorplan/nal/2f/"
+   },
+   "floors": [
+    {
+     "floor": "LG",
+     "zones": [
+      "24-Hour Study"
+     ]
+    },
+    {
+     "floor": "G",
+     "zones": [
+      "Help Desk",
+      "Group Study Rooms",
+      "Learning Cluster",
+      "Reserve",
+      "Reference",
+      "Current Newspapers",
+      "DVD / Multimedia",
+      "General Education",
+      "Gov Documents",
+      "University Archives",
+      "Kindle / AV (ask desk)"
+     ]
+    },
+    {
+     "floor": "1F",
+     "zones": [
+      "Books A, PL, Z",
+      "Periodicals A, PL-Z",
+      "Oversize A, PL, Z"
+     ]
+    },
+    {
+     "floor": "2F",
+     "zones": [
+      "Books C-N, T",
+      "Art Collection & Art Books",
+      "Local Art / Archives",
+      "Bound Periodicals C-N",
+      "Oversize C-N",
+      "Exhibition Area",
+      "Outdoor Reading Area",
+      "Quiet Study Zone",
+      "Visitor PC [Barrier-Free]",
+      "Printing / Scanning / Copying"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "UCL",
+   "name": "United College Wu Chung Library",
+   "building": "United College",
+   "lat": 22.4209,
+   "lng": 114.2046,
+   "approx": true,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2026/01/uc-20251231-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/ucl/",
+   "floors": [
+    {
+     "floor": "G",
+     "zones": [
+      "Help Desk",
+      "Reserve",
+      "Current Newspapers",
+      "General Education",
+      "AV / DVD / VCD / Multimedia"
+     ]
+    },
+    {
+     "floor": "1F",
+     "zones": [
+      "Books AC",
+      "ILC Collection"
+     ]
+    },
+    {
+     "floor": "2F",
+     "zones": [
+      "Books B",
+      "Periodicals",
+      "Reference",
+      "Gov Documents",
+      "University Archives",
+      "Oversize"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "MEL",
+   "name": "Li Ping Medical Library",
+   "building": "2/F, Lui Che Woo Clinical Sciences Bldg, Prince of Wales Hospital",
+   "lat": 22.3827,
+   "lng": 114.2094,
+   "approx": true,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2026/01/mel-20251231-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/mel/",
+   "vr_tour": "https://storage.net-fs.com/hosting/7884996/2/",
+   "floors": [
+    {
+     "floor": "2F",
+     "zones": [
+      "Medical Books (MD)",
+      "Periodicals",
+      "Newspapers",
+      "University Archive",
+      "AV / Reserve / Thesis (ask desk)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "LRC",
+   "name": "Legal Resources Centre",
+   "building": "2/F, Graduate Law Centre, Bank of America Tower, Central",
+   "lat": 22.2794,
+   "lng": 114.1664,
+   "approx": true,
+   "floorplan_pdf": "https://www.lib.cuhk.edu.hk/wp-content/uploads/2026/09/LRC-20260922-en.pdf",
+   "floorplan_pages": "https://www.lib.cuhk.edu.hk/en/floorplan/lrc/",
+   "vr_tour": "https://storage.net-fs.com/hosting/7884839/0/",
+   "floors": [
+    {
+     "floor": "2F",
+     "zones": [
+      "Essential course texts",
+      "4-hour / 1-day / 3-day Reserves",
+      "Mediation Institute Collection"
+     ]
+    }
+   ]
+  }
+ ]
+}
